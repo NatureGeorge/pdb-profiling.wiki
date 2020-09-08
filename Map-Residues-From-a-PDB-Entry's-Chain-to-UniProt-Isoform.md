@@ -1,8 +1,9 @@
 ## Pipeline
 
 1. Input: Chain Identifiers
-    * OPTION_1: `<PDB Entry ID><PDB Entity ID><PDB Author Chain ID>`
-    * OPTION_2: `<PDB Entry ID><PDB Struct Asym ID>`
+    * OPTION_1: `<PDB Entry ID><PDB Entity ID><PDB Author Chain ID>` (e.g. `{pdb_id: 6a8r, entity_id: 1, chain_id: B}`)
+    * OPTION_2: `<PDB Entry ID><PDB Struct Asym ID>` (e.g. `{pdb_id: 6a8r, struct_asym_id: A}`)
+    * NOTE: `{pdb_id: 6a8r, entity_id: 1, chain_id: B, struct_asym_id: A}, {pdb_id: 6a8r, entity_id: 1, chain_id: A, struct_asym_id: B}`
 2. External Resource: Retrieve the Corresponding UniProt Isoform via `SIFTS`
     * Map PDB Chain instance with corresponding UniProt isoform, considering the following properties:
         * **identity** (sequence identity score yield from the alignment of that PDB Entity's SEQRES and UniProt Isoform sequence)
