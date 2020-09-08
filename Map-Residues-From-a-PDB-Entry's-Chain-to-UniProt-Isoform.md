@@ -7,7 +7,7 @@
 2. External Resource: Retrieve the Corresponding UniProt Isoform via `SIFTS`
     * Map PDB Chain instance with corresponding UniProt isoform, considering the following properties:
         * **identity** (sequence identity score yield from the alignment of that PDB Entity's SEQRES and UniProt Isoform sequence)
-        * **mapped range/coverage*** (the aligned range)
+        * **mapped range/coverage** (the aligned range)
 3. Define the best isoform of those mapping results
     * Sort by `identity`, if same, then by `coverage length`. Select the one with the highest `identity` or `coverage length`
     * If `identity` and `coverage length` can not define the best isoform, select the canonical sequence defined by UniProtKB.
@@ -15,7 +15,7 @@
     * in ideal cases, the two range are of the same length and contains one segment in each range
     * for those multi-segment mapped ranges:
         * We can classify them into three categories: `Insertion`, `Deletion` and `Insertion&Deletion`
-        * We can examine whether the mapping is the result of _reverse matching_ and _segment-repeated matching_
+        * We can examine whether the mapping is the result of _reverse matching_ and whether the mapping is the result of _segment-repeated matching_
     * for those mapped ranges that have unequal length, we can either redo the alignment or retrieve the residue-level mapping details from `PDBe Graph DataBase` to yield the new mapped ranges with equal length
 5. Filtering data that does not meet user's requirements
     * e.g. filtering records with `identity` less than 0.9, with segment-repeated matching 
