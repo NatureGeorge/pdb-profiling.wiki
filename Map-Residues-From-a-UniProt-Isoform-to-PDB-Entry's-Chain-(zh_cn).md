@@ -5,7 +5,7 @@
 2. 外部资源: 通过`SIFTS`检索相应的PDB Chain实例
     * 考虑到`SIFTS`提供的以下属性，将UniProt异构体映射到相应的PDB链实例:
         * **identity** (序列识别得分来自于PDB Entity的SEQRES和UniProt可变剪切体序列的比对,由`SIFTS`预先完成)
-        * **mapped range/coverage*** (匹配上的范围,由`SIFTS`预先完成)
+        * **mapped range/coverage** (匹配上的范围,由`SIFTS`预先完成)
 3. 【可选项,此时默认不进行】定义这些映射结果的最佳可变剪切体
     * 按`identity`排序，如果相同，则按`coverage length`排序。选择`identity`或`coverage length`最大的一个
     * 如果`identity`和`coverage length`不能定义最佳的可变剪切体，选择UniProtKB定义的规范(canonical)序列
