@@ -17,7 +17,7 @@
     * 对于那些长度不等的映射范围，我们可以重新进行序列匹配(e.g. `biopython`)，也可以从PDBe Graph DataBase中检索残基水平的一对一映射细节，从而得到长度相等的新映射范围
 5. 【可选项,此时默认进行】过滤不符合用户要求的数据
     * e.g. 筛选掉`identity`小于0.9或段重复匹配的记录
-6. 外部资源: 检索`PDBe`提供的相应的残基水平信息，对于我们拥有的每个残基，获取特定链实例的以下信息:
+6. 外部资源: 检索`PDBe Graph DataBase`或`PDBe REST API`提供的相应的残基水平信息，对于我们拥有的每个残基，获取特定链实例的以下信息:
     * `residue_number`: SEQRES中该残基的索引，从1开始赋值
     * `author_residue_number`: 作者定义的残基索引
     * `author_insertion_code`: 作者定义的残基插入代码（罕见情况，例如`1jxq`）
